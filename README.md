@@ -1,80 +1,97 @@
-<div align="center">
-  <img height="150" src="https://camo.githubusercontent.com/62da68eb62b1e5f175f7d1f0191dd89a653d7908feb22d37d4a0ab07365d6791/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4d3967624264396e6244724f5475314d71782f67697068792e676966"  />
-</div>
+<h1 align="center">Hi, I'm Sneh Jani 👋</h1>
+<h3 align="center">Robotics & RL Researcher · Safe control for humanoid robots</h3>
 
-###
+<p align="center">
+  <a href="https://www.linkedin.com/in/sneh-jani/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/Dreamhead_1544"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <!-- Add your email: replace YOUR_EMAIL below and uncomment -->
+  <!-- <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> -->
+</p>
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=Codepen&logo=codepen&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="codepen logo"  />
-</div>
+---
 
-###
+### 🤖 About me
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=sneh3006.sneh3006&"  />
-</div>
+- 🎓 **M.Tech, Automation & Robotics** at **DIAT, Pune** · B.Tech in Computer Engineering from CSPIT, CHARUSAT
+- 🔬 Thesis research at **R&DE (Engineers), DRDO, Pune**: *Terrain-Aware Port-Hamiltonian CLF-CBF QP for Navigation and Dynamic Obstacle Avoidance of Unitree G1*
+- 🦿 I work where **reinforcement learning meets control theory**: learned walking policies with a safety filter on top that keeps the robot out of trouble
+- 📄 2 publications, including a **Best Paper Award** (ICIVC 2024)
+- 🔎 **Open to** robotics / RL engineer, AI/ML research and computer vision roles (internship or full-time), in Pune, Bengaluru, Ahmedabad or remote
 
-###
+---
 
-<h1 align="center">hey there 👋</h1>
+### 🚀 What I'm working on
 
-###
+**Safe navigation for the Unitree G1 humanoid** (M.Tech thesis, R&DE DRDO)
+- A port-Hamiltonian, collision-cone **CBF-QP safety filter** running at 50 Hz on top of a **PPO walking policy** in MuJoCo
+- A port-Hamiltonian lag model that brought RMS velocity tracking error down to **0.031 m/s, from 0.056 m/s**
+- Collisions with dynamic obstacles cut from **60% to 22.5%**
+- First part accepted at **IEEE WCAISR-2027**; extending it to terrain-aware navigation next
 
-<h3 align="left">👩‍💻  About Me</h3>
+**G1 locomotion on GPU**: training a 29-DoF G1 to walk with PPO, moving from MuJoCo to **MJX** for massively parallel training, with rewards for foot clearance, air time, slip and energy
 
-###
+---
 
-<p align="left">I'm Sneh Jani <br><br>- 🔭 I’m am Passionate about JavaScript <br>- 📚 I'm currently learning MERN Stack<br>- ⚡ I like Clean Code <br>- </p>
+### 📂 Projects
 
-###
+| Project | What it does | Stack |
+|---|---|---|
+| [**Liver Tumor Segmentation**](https://github.com/sneh3006/Liver-Cancer-Segmentation-) | Segments liver tumors in medical CT scans · **Dice 0.7683** | Python · Deep Learning · Jupyter |
+| **Lane Detection – e-Yantra Robotics Competition (Niti Vahan)** | Lane and centre-line detection for an autonomous vehicle task · scored **49.35 / 50** | Python · OpenCV |
+| **Sentiment Analysis** (research paper) | NLP sentiment analysis · 🏆 **Best Paper Award, ICIVC 2024** | Python · NLP |
+| [**Student Chatbot**](https://github.com/sneh3006/Student_Chatbot) | Conversational assistant for student queries | Rasa 3 |
 
-<h3 align="left">🛠 Language and tools</h3>
+---
 
-###
+### 📄 Publications
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
+- **IEEE WCAISR-2027** (Chandigarh University): Port-Hamiltonian CBF-QP safety filter for humanoid obstacle avoidance · *accepted*
+- **ICIVC 2024**: Sentiment analysis research · 🏆 *Best Paper Award*
 
-###
+---
 
-<h3 align="left">🔥   My Stats :</h3>
+### 🛠 Tech stack
 
-###
+**Robotics & RL**
+<p>
+  <img src="https://img.shields.io/badge/MuJoCo-1F2937?style=flat-square" />
+  <img src="https://img.shields.io/badge/MJX-1F2937?style=flat-square" />
+  <img src="https://img.shields.io/badge/Stable--Baselines3-1F2937?style=flat-square" />
+  <img src="https://img.shields.io/badge/PPO-1F2937?style=flat-square" />
+  <img src="https://img.shields.io/badge/CLF--CBF%20QP-1F2937?style=flat-square" />
+  <img src="https://img.shields.io/badge/Gymnasium-1F2937?style=flat-square" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sneh3006&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=sneh3006&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+**ML & Vision**
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/JAX-A8B9CC?style=flat-square&logo=jax&logoColor=black" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+</p>
 
-###
+**Languages & Tools**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" />
+</p>
 
+---
+
+### 🌱 Currently learning
+
+- Writing clean, from-scratch RL environments and training code
+- Data structures & algorithms (NeetCode 80)
+- ROS 2 and sim-to-real deployment
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneh3006&layout=compact&theme=github_dark&hide_border=true" height="150" alt="Top languages"/>
+  <img src="https://streak-stats.demolab.com?user=sneh3006&theme=github-dark-blue&hide_border=true" height="150" alt="GitHub streak"/>
+</p>
