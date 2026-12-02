@@ -163,9 +163,7 @@ Conversational assistant for student queries, built on Rasa 3.
   <img src="https://streak-stats.demolab.com?user=sneh3006&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sneh3006&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
-</p>
+
 
 <!-- Snake animation: works after you add .github/workflows/snake.yml (see that file) -->
 <p align="center">
