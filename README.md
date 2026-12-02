@@ -91,7 +91,3 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneh3006&layout=compact&theme=github_dark&hide_border=true" height="150" alt="Top languages"/>
-  <img src="https://streak-stats.demolab.com?user=sneh3006&theme=github-dark-blue&hide_border=true" height="150" alt="GitHub streak"/>
-</p>
