@@ -31,7 +31,6 @@
 
 ## 🤖 About me
 
-<img align="right" width="320" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneh3006&layout=compact&theme=tokyonight&hide_border=true&card_width=320" alt="Top languages"/>
 
 ```python
 class SnehJani:
